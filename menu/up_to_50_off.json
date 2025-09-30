@@ -1,0 +1,373 @@
+{
+  "id": "up_to_50_off",
+  "title": "UP TO 50% OFF",
+  "items": [
+    {
+      "id": "king_deal_meal",
+      "name": "KING DEAL MEAL",
+      "description": "",
+      "price_kd": 2.5,
+      "image_url": "",
+      "tags": [
+        "king",
+        "deal",
+        "meal"
+      ]
+    },
+    {
+      "id": "jr_king_deal_meal",
+      "name": "JR KING DEAL MEAL",
+      "description": "",
+      "price_kd": 1.85,
+      "image_url": "",
+      "tags": [
+        "jr",
+        "king",
+        "deal",
+        "meal"
+      ]
+    },
+    {
+      "id": "double_king_deal_meal",
+      "name": "DOUBLE KING DEAL MEAL",
+      "description": "",
+      "price_kd": 3.25,
+      "image_url": "",
+      "tags": [
+        "double",
+        "king",
+        "deal",
+        "meal"
+      ]
+    },
+    {
+      "id": "junior_mushroom_n_swiss_king_meal",
+      "name": "JUNIOR MUSHROOM 'N' SWISS KING MEAL",
+      "description": "",
+      "price_kd": 1.15,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "mushroom",
+        "'n'",
+        "swiss",
+        "king",
+        "meal"
+      ]
+    },
+    {
+      "id": "junior_steakhouse_king_meal",
+      "name": "JUNIOR STEAKHOUSE KING MEAL",
+      "description": "",
+      "price_kd": 1.15,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "steakhouse",
+        "king",
+        "meal"
+      ]
+    },
+    {
+      "id": "junior_chicken_steakhouse_king_meal",
+      "name": "JUNIOR CHICKEN STEAKHOUSE KING MEAL",
+      "description": "",
+      "price_kd": 1.15,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "chicken",
+        "steakhouse",
+        "king",
+        "meal"
+      ]
+    },
+    {
+      "id": "junior_big_king_king_meal",
+      "name": "JUNIOR BIG KING KING MEAL",
+      "description": "",
+      "price_kd": 1.15,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "big",
+        "king",
+        "king",
+        "meal"
+      ]
+    },
+    {
+      "id": "junior_chicken_big_king_king_meal",
+      "name": "JUNIOR CHICKEN BIG KING KING MEAL",
+      "description": "",
+      "price_kd": 1.15,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "chicken",
+        "big",
+        "king",
+        "king",
+        "meal"
+      ]
+    },
+    {
+      "id": "deluxe_chicken_burger_king_meal",
+      "name": "DELUXE CHICKEN BURGER KING MEAL",
+      "description": "",
+      "price_kd": 1.15,
+      "image_url": "",
+      "tags": [
+        "deluxe",
+        "chicken",
+        "burger",
+        "king",
+        "meal"
+      ]
+    },
+    {
+      "id": "plant_based_royale_king_meal",
+      "name": "PLANT-BASED ROYALE KING MEAL",
+      "description": "",
+      "price_kd": 1.25,
+      "image_url": "",
+      "tags": [
+        "plant-based",
+        "royale",
+        "king",
+        "meal"
+      ]
+    },
+    {
+      "id": "plant_based_whopper_king_meal",
+      "name": "PLANT-BASED WHOPPER KING MEAL",
+      "description": "",
+      "price_kd": 1.25,
+      "image_url": "",
+      "tags": [
+        "plant-based",
+        "whopper",
+        "king",
+        "meal"
+      ]
+    },
+    {
+      "id": "chicken_royale_king_meal",
+      "name": "CHICKEN ROYALE KING MEAL",
+      "description": "",
+      "price_kd": 1.25,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "royale",
+        "king",
+        "meal"
+      ]
+    },
+    {
+      "id": "whopper_king_meal",
+      "name": "WHOPPER KING MEAL",
+      "description": "",
+      "price_kd": 1.25,
+      "image_url": "",
+      "tags": [
+        "whopper",
+        "king",
+        "meal"
+      ]
+    },
+    {
+      "id": "spicy_chicken_royale_king_meal",
+      "name": "SPICY CHICKEN ROYALE KING MEAL",
+      "description": "",
+      "price_kd": 1.35,
+      "image_url": "",
+      "tags": [
+        "spicy",
+        "chicken",
+        "royale",
+        "king",
+        "meal"
+      ]
+    },
+    {
+      "id": "king_chicken_fillet_king_meal",
+      "name": "KING CHICKEN FILLET KING MEAL",
+      "description": "",
+      "price_kd": 1.8,
+      "image_url": "",
+      "tags": [
+        "king",
+        "chicken",
+        "fillet",
+        "king",
+        "meal"
+      ]
+    },
+    {
+      "id": "chicken_whopper_king_meal",
+      "name": "CHICKEN WHOPPER KING MEAL",
+      "description": "",
+      "price_kd": 1.8,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "whopper",
+        "king",
+        "meal"
+      ]
+    },
+    {
+      "id": "whopper_jr_king_meal",
+      "name": "WHOPPER JR KING MEAL",
+      "description": "",
+      "price_kd": 1.15,
+      "image_url": "",
+      "tags": [
+        "whopper",
+        "jr",
+        "king",
+        "meal"
+      ]
+    },
+    {
+      "id": "chicken_burger_king_meal",
+      "name": "CHICKEN BURGER KING MEAL",
+      "description": "",
+      "price_kd": 1.2,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "burger",
+        "king",
+        "meal"
+      ]
+    },
+    {
+      "id": "6_pcs_chicken_tenders_king_meal",
+      "name": "6 PCS CHICKEN TENDERS KING MEAL",
+      "description": "",
+      "price_kd": 1.1,
+      "image_url": "",
+      "tags": [
+        "6",
+        "pcs",
+        "chicken",
+        "tenders",
+        "king",
+        "meal"
+      ]
+    },
+    {
+      "id": "10_pcs_chicken_tenders_king_meal",
+      "name": "10 PCS CHICKEN TENDERS KING MEAL",
+      "description": "",
+      "price_kd": 1.2,
+      "image_url": "",
+      "tags": [
+        "10",
+        "pcs",
+        "chicken",
+        "tenders",
+        "king",
+        "meal"
+      ]
+    },
+    {
+      "id": "big_king_beef_xl_meal",
+      "name": "BIG KING BEEF XL MEAL",
+      "description": "",
+      "price_kd": 1.95,
+      "image_url": "",
+      "tags": [
+        "big",
+        "king",
+        "beef",
+        "xl",
+        "meal"
+      ]
+    },
+    {
+      "id": "big_king_royale_meal",
+      "name": "BIG KING ROYALE MEAL",
+      "description": "",
+      "price_kd": 1.95,
+      "image_url": "",
+      "tags": [
+        "big",
+        "king",
+        "royale",
+        "meal"
+      ]
+    },
+    {
+      "id": "double_whopper_king_meal",
+      "name": "DOUBLE WHOPPER KING MEAL",
+      "description": "",
+      "price_kd": 1.95,
+      "image_url": "",
+      "tags": [
+        "double",
+        "whopper",
+        "king",
+        "meal"
+      ]
+    },
+    {
+      "id": "mushroom_n_swiss_xxl_king_meal",
+      "name": "MUSHROOM 'N' SWISS XXL KING MEAL",
+      "description": "",
+      "price_kd": 1.95,
+      "image_url": "",
+      "tags": [
+        "mushroom",
+        "'n'",
+        "swiss",
+        "xxl",
+        "king",
+        "meal"
+      ]
+    },
+    {
+      "id": "triple_whopper_king_meal",
+      "name": "TRIPLE WHOPPER KING MEAL",
+      "description": "",
+      "price_kd": 2.4,
+      "image_url": "",
+      "tags": [
+        "triple",
+        "whopper",
+        "king",
+        "meal"
+      ]
+    },
+    {
+      "id": "double_chicken_royale_king_meal",
+      "name": "DOUBLE CHICKEN ROYALE KING MEAL",
+      "description": "",
+      "price_kd": 1.95,
+      "image_url": "",
+      "tags": [
+        "double",
+        "chicken",
+        "royale",
+        "king",
+        "meal"
+      ]
+    },
+    {
+      "id": "double_cheese_burger_king_meal",
+      "name": "DOUBLE CHEESE BURGER KING MEAL",
+      "description": "",
+      "price_kd": 1.2,
+      "image_url": "",
+      "tags": [
+        "double",
+        "cheese",
+        "burger",
+        "king",
+        "meal"
+      ]
+    }
+  ]
+}

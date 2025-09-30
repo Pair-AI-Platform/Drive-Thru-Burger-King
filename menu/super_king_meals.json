@@ -1,0 +1,567 @@
+{
+  "id": "super_king_meals",
+  "title": "SUPER KING MEALS",
+  "items": [
+    {
+      "id": "spicy_chipotle_royale_super_king",
+      "name": "SPICY CHIPOTLE ROYALE – SUPER KING",
+      "description": "",
+      "price_kd": 3.0,
+      "image_url": "",
+      "tags": [
+        "spicy",
+        "chipotle",
+        "royale",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "spicy_chipotle_beef_super_king",
+      "name": "SPICY CHIPOTLE BEEF – SUPER KING",
+      "description": "",
+      "price_kd": 3.0,
+      "image_url": "",
+      "tags": [
+        "spicy",
+        "chipotle",
+        "beef",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "pesto_mayo_royale_super_king",
+      "name": "PESTO MAYO ROYALE – SUPER KING",
+      "description": "",
+      "price_kd": 3.0,
+      "image_url": "",
+      "tags": [
+        "pesto",
+        "mayo",
+        "royale",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "pesto_mayo_fillet_super_king",
+      "name": "PESTO MAYO FILLET – SUPER KING",
+      "description": "",
+      "price_kd": 3.05,
+      "image_url": "",
+      "tags": [
+        "pesto",
+        "mayo",
+        "fillet",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "classic_crispy_fillet_super_king",
+      "name": "CLASSIC CRISPY FILLET – SUPER KING",
+      "description": "",
+      "price_kd": 3.0,
+      "image_url": "",
+      "tags": [
+        "classic",
+        "crispy",
+        "fillet",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "spicy_crispy_fillet_super_king",
+      "name": "SPICY CRISPY FILLET – SUPER KING",
+      "description": "",
+      "price_kd": 3.1,
+      "image_url": "",
+      "tags": [
+        "spicy",
+        "crispy",
+        "fillet",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "chicken_wings_meal_super_king",
+      "name": "CHICKEN WINGS MEAL – SUPER KING",
+      "description": "",
+      "price_kd": 2.75,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "wings",
+        "meal",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "chicken_wings_meal_plus_super_king",
+      "name": "CHICKEN WINGS MEAL PLUS – SUPER KING",
+      "description": "",
+      "price_kd": 2.9,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "wings",
+        "meal",
+        "plus",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "chicken_fries_burger_meal_super_king",
+      "name": "CHICKEN FRIES BURGER MEAL – SUPER KING",
+      "description": "",
+      "price_kd": 2.05,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "fries",
+        "burger",
+        "meal",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "beef_fries_burger_meal_super_king",
+      "name": "BEEF FRIES BURGER MEAL – SUPER KING",
+      "description": "",
+      "price_kd": 2.05,
+      "image_url": "",
+      "tags": [
+        "beef",
+        "fries",
+        "burger",
+        "meal",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "mushroom_n_swiss_xxl_meal_super_king",
+      "name": "MUSHROOM 'N' SWISS XXL MEAL – SUPER KING",
+      "description": "",
+      "price_kd": 3.15,
+      "image_url": "",
+      "tags": [
+        "mushroom",
+        "'n'",
+        "swiss",
+        "xxl",
+        "meal",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "junior_mushroom_n_swiss_meal_super_king",
+      "name": "JUNIOR MUSHROOM 'N' SWISS MEAL – SUPER KING",
+      "description": "",
+      "price_kd": 2.45,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "mushroom",
+        "'n'",
+        "swiss",
+        "meal",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "junior_steakhouse_meal_super_king",
+      "name": "JUNIOR STEAKHOUSE MEAL – SUPER KING",
+      "description": "",
+      "price_kd": 2.45,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "steakhouse",
+        "meal",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "junior_chicken_steakhouse_meal_super_king",
+      "name": "JUNIOR CHICKEN STEAKHOUSE MEAL – SUPER KING",
+      "description": "",
+      "price_kd": 2.45,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "chicken",
+        "steakhouse",
+        "meal",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "junior_big_king_meal_super_king",
+      "name": "JUNIOR BIG KING MEAL – SUPER KING",
+      "description": "",
+      "price_kd": 2.45,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "big",
+        "king",
+        "meal",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "junior_chicken_big_king_meal_super_king",
+      "name": "JUNIOR CHICKEN BIG KING MEAL – SUPER KING",
+      "description": "",
+      "price_kd": 2.45,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "chicken",
+        "big",
+        "king",
+        "meal",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "deluxe_chicken_burger_meal_super_king",
+      "name": "DELUXE CHICKEN BURGER MEAL – SUPER KING",
+      "description": "",
+      "price_kd": 2.45,
+      "image_url": "",
+      "tags": [
+        "deluxe",
+        "chicken",
+        "burger",
+        "meal",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "big_king_beef_xl_meal_super_king",
+      "name": "BIG KING BEEF XL MEAL – SUPER KING",
+      "description": "",
+      "price_kd": 3.15,
+      "image_url": "",
+      "tags": [
+        "big",
+        "king",
+        "beef",
+        "xl",
+        "meal",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "big_king_royale_meal_super_king",
+      "name": "BIG KING ROYALE MEAL – SUPER KING",
+      "description": "",
+      "price_kd": 3.15,
+      "image_url": "",
+      "tags": [
+        "big",
+        "king",
+        "royale",
+        "meal",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "king_chicken_fillet_meal_super_king",
+      "name": "KING CHICKEN FILLET MEAL – SUPER KING",
+      "description": "",
+      "price_kd": 2.95,
+      "image_url": "",
+      "tags": [
+        "king",
+        "chicken",
+        "fillet",
+        "meal",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "spicy_chicken_royale_meal_super_king",
+      "name": "SPICY CHICKEN ROYALE MEAL – SUPER KING",
+      "description": "",
+      "price_kd": 2.8,
+      "image_url": "",
+      "tags": [
+        "spicy",
+        "chicken",
+        "royale",
+        "meal",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "double_chicken_royale_meal_super_king",
+      "name": "DOUBLE CHICKEN ROYALE MEAL – SUPER KING",
+      "description": "",
+      "price_kd": 3.15,
+      "image_url": "",
+      "tags": [
+        "double",
+        "chicken",
+        "royale",
+        "meal",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "chicken_whopper_meal_super_king",
+      "name": "CHICKEN WHOPPER MEAL – SUPER KING",
+      "description": "",
+      "price_kd": 2.9,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "whopper",
+        "meal",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "plant_based_royale_super_king",
+      "name": "PLANT-BASED ROYALE – SUPER KING",
+      "description": "",
+      "price_kd": 2.75,
+      "image_url": "",
+      "tags": [
+        "plant-based",
+        "royale",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "chicken_royale_meal_super_king",
+      "name": "CHICKEN ROYALE MEAL – SUPER KING",
+      "description": "",
+      "price_kd": 2.75,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "royale",
+        "meal",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "plant_based_whopper_super_king",
+      "name": "PLANT-BASED WHOPPER – SUPER KING",
+      "description": "",
+      "price_kd": 2.75,
+      "image_url": "",
+      "tags": [
+        "plant-based",
+        "whopper",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "whopper_meal_super_king",
+      "name": "WHOPPER MEAL – SUPER KING",
+      "description": "",
+      "price_kd": 2.75,
+      "image_url": "",
+      "tags": [
+        "whopper",
+        "meal",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "steakhouse_beef_meal_super_king",
+      "name": "STEAKHOUSE BEEF MEAL – SUPER KING",
+      "description": "",
+      "price_kd": 3.05,
+      "image_url": "",
+      "tags": [
+        "steakhouse",
+        "beef",
+        "meal",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "grilled_chicken_steakhouse_meal_super_king",
+      "name": "GRILLED CHICKEN STEAKHOUSE MEAL – SUPER KING",
+      "description": "",
+      "price_kd": 3.2,
+      "image_url": "",
+      "tags": [
+        "grilled",
+        "chicken",
+        "steakhouse",
+        "meal",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "double_whopper_meal_super_king",
+      "name": "DOUBLE WHOPPER MEAL – SUPER KING",
+      "description": "",
+      "price_kd": 3.15,
+      "image_url": "",
+      "tags": [
+        "double",
+        "whopper",
+        "meal",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "6_pcs_chicken_tenders_meal_super_king",
+      "name": "6 PCS CHICKEN TENDERS MEAL – SUPER KING",
+      "description": "",
+      "price_kd": 2.4,
+      "image_url": "",
+      "tags": [
+        "6",
+        "pcs",
+        "chicken",
+        "tenders",
+        "meal",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "triple_whopper_meal_super_king",
+      "name": "TRIPLE WHOPPER MEAL – SUPER KING",
+      "description": "",
+      "price_kd": 3.55,
+      "image_url": "",
+      "tags": [
+        "triple",
+        "whopper",
+        "meal",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "whopper_jr_meal_super_king",
+      "name": "WHOPPER JR MEAL – SUPER KING",
+      "description": "",
+      "price_kd": 2.45,
+      "image_url": "",
+      "tags": [
+        "whopper",
+        "jr",
+        "meal",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "10_pcs_chicken_tenders_meal_super_king",
+      "name": "10 PCS CHICKEN TENDERS MEAL – SUPER KING",
+      "description": "",
+      "price_kd": 2.7,
+      "image_url": "",
+      "tags": [
+        "10",
+        "pcs",
+        "chicken",
+        "tenders",
+        "meal",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "double_cheese_burger_meal_super_king",
+      "name": "DOUBLE CHEESE BURGER MEAL – SUPER KING",
+      "description": "",
+      "price_kd": 2.55,
+      "image_url": "",
+      "tags": [
+        "double",
+        "cheese",
+        "burger",
+        "meal",
+        "–",
+        "super",
+        "king"
+      ]
+    },
+    {
+      "id": "chicken_burger_meal_super_king",
+      "name": "CHICKEN BURGER MEAL – SUPER KING",
+      "description": "",
+      "price_kd": 2.4,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "burger",
+        "meal",
+        "–",
+        "super",
+        "king"
+      ]
+    }
+  ]
+}

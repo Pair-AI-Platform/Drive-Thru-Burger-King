@@ -1,0 +1,73 @@
+{
+  "id": "kids_meals",
+  "title": "Kids Meals",
+  "items": [
+    {
+      "id": "4_pcs_chicken_tenders_kids_meal",
+      "name": "4 PCS CHICKEN TENDERS KIDS MEAL",
+      "description": "",
+      "price_kd": 1.0,
+      "image_url": "",
+      "tags": [
+        "4",
+        "pcs",
+        "chicken",
+        "tenders",
+        "kids",
+        "meal"
+      ]
+    },
+    {
+      "id": "cheeseburger_kids_meal",
+      "name": "CHEESEBURGER KIDS MEAL",
+      "description": "",
+      "price_kd": 1.0,
+      "image_url": "",
+      "tags": [
+        "cheeseburger",
+        "kids",
+        "meal"
+      ]
+    },
+    {
+      "id": "chicken_burger_kids_meal",
+      "name": "CHICKEN BURGER KIDS MEAL",
+      "description": "",
+      "price_kd": 1.0,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "burger",
+        "kids",
+        "meal"
+      ]
+    },
+    {
+      "id": "hamburger_kids_meal",
+      "name": "HAMBURGER KIDS MEAL",
+      "description": "",
+      "price_kd": 1.0,
+      "image_url": "",
+      "tags": [
+        "hamburger",
+        "kids",
+        "meal"
+      ]
+    },
+    {
+      "id": "junior_6_pcs_chicken_tenders_meal",
+      "name": "JUNIOR 6 PCS CHICKEN TENDERS MEAL",
+      "description": "",
+      "price_kd": 1.4,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "6",
+        "pcs",
+        "chicken",
+        "tenders",
+        "meal"
+      ]
+    }
+  ]
+}

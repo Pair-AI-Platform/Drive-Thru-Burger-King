@@ -1,0 +1,304 @@
+{
+  "id": "chicken_crispy_meals",
+  "title": "CHICKEN & CRISPY MEALS",
+  "items": [
+    {
+      "id": "spicy_chipotle_royale_meal",
+      "name": "SPICY CHIPOTLE ROYALE MEAL",
+      "description": "",
+      "price_kd": 2.5,
+      "image_url": "",
+      "tags": [
+        "spicy",
+        "chipotle",
+        "royale",
+        "meal"
+      ]
+    },
+    {
+      "id": "pesto_mayo_royale_meal",
+      "name": "PESTO MAYO ROYALE MEAL",
+      "description": "",
+      "price_kd": 2.5,
+      "image_url": "",
+      "tags": [
+        "pesto",
+        "mayo",
+        "royale",
+        "meal"
+      ]
+    },
+    {
+      "id": "pesto_mayo_fillet_meal",
+      "name": "PESTO MAYO FILLET MEAL",
+      "description": "",
+      "price_kd": 2.55,
+      "image_url": "",
+      "tags": [
+        "pesto",
+        "mayo",
+        "fillet",
+        "meal"
+      ]
+    },
+    {
+      "id": "classic_crispy_fillet_meal",
+      "name": "CLASSIC CRISPY FILLET MEAL",
+      "description": "",
+      "price_kd": 2.5,
+      "image_url": "",
+      "tags": [
+        "classic",
+        "crispy",
+        "fillet",
+        "meal"
+      ]
+    },
+    {
+      "id": "spicy_crispy_fillet_meal",
+      "name": "SPICY CRISPY FILLET MEAL",
+      "description": "",
+      "price_kd": 2.6,
+      "image_url": "",
+      "tags": [
+        "spicy",
+        "crispy",
+        "fillet",
+        "meal"
+      ]
+    },
+    {
+      "id": "chicken_wings_meal",
+      "name": "CHICKEN WINGS MEAL",
+      "description": "",
+      "price_kd": 2.25,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "wings",
+        "meal"
+      ]
+    },
+    {
+      "id": "chicken_wings_meal_plus",
+      "name": "CHICKEN WINGS MEAL PLUS",
+      "description": "",
+      "price_kd": 2.4,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "wings",
+        "meal",
+        "plus"
+      ]
+    },
+    {
+      "id": "chicken_fries_burger_meal",
+      "name": "CHICKEN FRIES BURGER MEAL",
+      "description": "",
+      "price_kd": 1.25,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "fries",
+        "burger",
+        "meal"
+      ]
+    },
+    {
+      "id": "junior_chicken_steakhouse_meal",
+      "name": "JUNIOR CHICKEN STEAKHOUSE MEAL",
+      "description": "",
+      "price_kd": 1.95,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "chicken",
+        "steakhouse",
+        "meal"
+      ]
+    },
+    {
+      "id": "junior_chicken_big_king_meal",
+      "name": "JUNIOR CHICKEN BIG KING MEAL",
+      "description": "",
+      "price_kd": 1.95,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "chicken",
+        "big",
+        "king",
+        "meal"
+      ]
+    },
+    {
+      "id": "deluxe_chicken_burger_meal",
+      "name": "DELUXE CHICKEN BURGER MEAL",
+      "description": "",
+      "price_kd": 1.95,
+      "image_url": "",
+      "tags": [
+        "deluxe",
+        "chicken",
+        "burger",
+        "meal"
+      ]
+    },
+    {
+      "id": "plant_based_royale_meal",
+      "name": "PLANT-BASED ROYALE MEAL",
+      "description": "",
+      "price_kd": 2.25,
+      "image_url": "",
+      "tags": [
+        "plant-based",
+        "royale",
+        "meal"
+      ]
+    },
+    {
+      "id": "big_king_royale_meal",
+      "name": "BIG KING ROYALE MEAL",
+      "description": "",
+      "price_kd": 2.65,
+      "image_url": "",
+      "tags": [
+        "big",
+        "king",
+        "royale",
+        "meal"
+      ]
+    },
+    {
+      "id": "grilled_chicken_steakhouse_meal",
+      "name": "GRILLED CHICKEN STEAKHOUSE MEAL",
+      "description": "",
+      "price_kd": 2.65,
+      "image_url": "",
+      "tags": [
+        "grilled",
+        "chicken",
+        "steakhouse",
+        "meal"
+      ]
+    },
+    {
+      "id": "spicy_chicken_royale_meal",
+      "name": "SPICY CHICKEN ROYALE MEAL",
+      "description": "",
+      "price_kd": 2.3,
+      "image_url": "",
+      "tags": [
+        "spicy",
+        "chicken",
+        "royale",
+        "meal"
+      ]
+    },
+    {
+      "id": "double_chicken_royale_meal",
+      "name": "DOUBLE CHICKEN ROYALE MEAL",
+      "description": "",
+      "price_kd": 2.65,
+      "image_url": "",
+      "tags": [
+        "double",
+        "chicken",
+        "royale",
+        "meal"
+      ]
+    },
+    {
+      "id": "chicken_whopper_meal",
+      "name": "CHICKEN WHOPPER MEAL",
+      "description": "",
+      "price_kd": 2.45,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "whopper",
+        "meal"
+      ]
+    },
+    {
+      "id": "chicken_royale_meal",
+      "name": "CHICKEN ROYALE MEAL",
+      "description": "",
+      "price_kd": 2.25,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "royale",
+        "meal"
+      ]
+    },
+    {
+      "id": "king_chicken_fillet_meal",
+      "name": "KING CHICKEN FILLET MEAL",
+      "description": "",
+      "price_kd": 2.45,
+      "image_url": "",
+      "tags": [
+        "king",
+        "chicken",
+        "fillet",
+        "meal"
+      ]
+    },
+    {
+      "id": "chicken_burger_meal",
+      "name": "CHICKEN BURGER MEAL",
+      "description": "",
+      "price_kd": 1.9,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "burger",
+        "meal"
+      ]
+    },
+    {
+      "id": "6_pcs_plant_based_nuggets_meal",
+      "name": "6 PCS PLANT-BASED NUGGETS MEAL",
+      "description": "",
+      "price_kd": 1.9,
+      "image_url": "",
+      "tags": [
+        "6",
+        "pcs",
+        "plant-based",
+        "nuggets",
+        "meal"
+      ]
+    },
+    {
+      "id": "6_pcs_chicken_tenders_meal",
+      "name": "6 PCS CHICKEN TENDERS MEAL",
+      "description": "",
+      "price_kd": 1.9,
+      "image_url": "",
+      "tags": [
+        "6",
+        "pcs",
+        "chicken",
+        "tenders",
+        "meal"
+      ]
+    },
+    {
+      "id": "10_pcs_chicken_tenders_meal",
+      "name": "10 PCS CHICKEN TENDERS MEAL",
+      "description": "",
+      "price_kd": 2.2,
+      "image_url": "",
+      "tags": [
+        "10",
+        "pcs",
+        "chicken",
+        "tenders",
+        "meal"
+      ]
+    }
+  ]
+}

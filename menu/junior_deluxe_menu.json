@@ -1,0 +1,208 @@
+{
+  "id": "junior_deluxe_menu",
+  "title": "Junior Deluxe Menu",
+  "items": [
+    {
+      "id": "chicken_fries_burger_meal",
+      "name": "CHICKEN FRIES BURGER MEAL",
+      "description": "",
+      "price_kd": 1.25,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "fries",
+        "burger",
+        "meal"
+      ]
+    },
+    {
+      "id": "beef_fries_burger_meal",
+      "name": "BEEF FRIES BURGER MEAL",
+      "description": "",
+      "price_kd": 1.25,
+      "image_url": "",
+      "tags": [
+        "beef",
+        "fries",
+        "burger",
+        "meal"
+      ]
+    },
+    {
+      "id": "junior_mushroom_n_swiss_meal",
+      "name": "JUNIOR MUSHROOM 'N' SWISS MEAL",
+      "description": "",
+      "price_kd": 1.95,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "mushroom",
+        "'n'",
+        "swiss",
+        "meal"
+      ]
+    },
+    {
+      "id": "junior_steakhouse_meal",
+      "name": "JUNIOR STEAKHOUSE MEAL",
+      "description": "",
+      "price_kd": 1.95,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "steakhouse",
+        "meal"
+      ]
+    },
+    {
+      "id": "junior_chicken_steakhouse_meal",
+      "name": "JUNIOR CHICKEN STEAKHOUSE MEAL",
+      "description": "",
+      "price_kd": 1.95,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "chicken",
+        "steakhouse",
+        "meal"
+      ]
+    },
+    {
+      "id": "junior_big_king_meal",
+      "name": "JUNIOR BIG KING MEAL",
+      "description": "",
+      "price_kd": 1.95,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "big",
+        "king",
+        "meal"
+      ]
+    },
+    {
+      "id": "junior_chicken_big_king_meal",
+      "name": "JUNIOR CHICKEN BIG KING MEAL",
+      "description": "",
+      "price_kd": 1.95,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "chicken",
+        "big",
+        "king",
+        "meal"
+      ]
+    },
+    {
+      "id": "deluxe_chicken_burger_meal",
+      "name": "DELUXE CHICKEN BURGER MEAL",
+      "description": "",
+      "price_kd": 1.95,
+      "image_url": "",
+      "tags": [
+        "deluxe",
+        "chicken",
+        "burger",
+        "meal"
+      ]
+    },
+    {
+      "id": "chicken_fries_burger",
+      "name": "CHICKEN FRIES BURGER",
+      "description": "",
+      "price_kd": 0.7,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "fries",
+        "burger"
+      ]
+    },
+    {
+      "id": "beef_fries_burger",
+      "name": "BEEF FRIES BURGER",
+      "description": "",
+      "price_kd": 0.7,
+      "image_url": "",
+      "tags": [
+        "beef",
+        "fries",
+        "burger"
+      ]
+    },
+    {
+      "id": "junior_mushroom_n_swiss",
+      "name": "JUNIOR MUSHROOM 'N' SWISS",
+      "description": "",
+      "price_kd": 1.1,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "mushroom",
+        "'n'",
+        "swiss"
+      ]
+    },
+    {
+      "id": "junior_steakhouse",
+      "name": "JUNIOR STEAKHOUSE",
+      "description": "",
+      "price_kd": 1.1,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "steakhouse"
+      ]
+    },
+    {
+      "id": "junior_chicken_steakhouse",
+      "name": "JUNIOR CHICKEN STEAKHOUSE",
+      "description": "",
+      "price_kd": 1.1,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "chicken",
+        "steakhouse"
+      ]
+    },
+    {
+      "id": "junior_big_king",
+      "name": "JUNIOR BIG KING",
+      "description": "",
+      "price_kd": 1.1,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "big",
+        "king"
+      ]
+    },
+    {
+      "id": "junior_chicken_big_king",
+      "name": "JUNIOR CHICKEN BIG KING",
+      "description": "",
+      "price_kd": 1.1,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "chicken",
+        "big",
+        "king"
+      ]
+    },
+    {
+      "id": "deluxe_chicken_burger",
+      "name": "DELUXE CHICKEN BURGER",
+      "description": "",
+      "price_kd": 1.1,
+      "image_url": "",
+      "tags": [
+        "deluxe",
+        "chicken",
+        "burger"
+      ]
+    }
+  ]
+}

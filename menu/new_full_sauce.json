@@ -1,0 +1,142 @@
+{
+  "id": "new_full_sauce",
+  "title": "NEW FULL SAUCE",
+  "items": [
+    {
+      "id": "full_sauce_deal",
+      "name": "FULL SAUCE DEAL",
+      "description": "",
+      "price_kd": 2.75,
+      "image_url": "",
+      "tags": [
+        "full",
+        "sauce",
+        "deal"
+      ]
+    },
+    {
+      "id": "spicy_chipotle_royale_meal",
+      "name": "SPICY CHIPOTLE ROYALE MEAL",
+      "description": "",
+      "price_kd": 2.5,
+      "image_url": "",
+      "tags": [
+        "spicy",
+        "chipotle",
+        "royale",
+        "meal"
+      ]
+    },
+    {
+      "id": "spicy_chipotle_beef_meal",
+      "name": "SPICY CHIPOTLE BEEF MEAL",
+      "description": "",
+      "price_kd": 2.5,
+      "image_url": "",
+      "tags": [
+        "spicy",
+        "chipotle",
+        "beef",
+        "meal"
+      ]
+    },
+    {
+      "id": "pesto_mayo_royale_meal",
+      "name": "PESTO MAYO ROYALE MEAL",
+      "description": "",
+      "price_kd": 2.5,
+      "image_url": "",
+      "tags": [
+        "pesto",
+        "mayo",
+        "royale",
+        "meal"
+      ]
+    },
+    {
+      "id": "pesto_mayo_fillet_meal",
+      "name": "PESTO MAYO FILLET MEAL",
+      "description": "",
+      "price_kd": 2.5,
+      "image_url": "",
+      "tags": [
+        "pesto",
+        "mayo",
+        "fillet",
+        "meal"
+      ]
+    },
+    {
+      "id": "spicy_chipotle_royale",
+      "name": "SPICY CHIPOTLE ROYALE",
+      "description": "",
+      "price_kd": 1.65,
+      "image_url": "",
+      "tags": [
+        "spicy",
+        "chipotle",
+        "royale"
+      ]
+    },
+    {
+      "id": "spicy_chipotle_beef",
+      "name": "SPICY CHIPOTLE BEEF",
+      "description": "",
+      "price_kd": 1.65,
+      "image_url": "",
+      "tags": [
+        "spicy",
+        "chipotle",
+        "beef"
+      ]
+    },
+    {
+      "id": "pesto_mayo_royale",
+      "name": "PESTO MAYO ROYALE",
+      "description": "",
+      "price_kd": 1.65,
+      "image_url": "",
+      "tags": [
+        "pesto",
+        "mayo",
+        "royale"
+      ]
+    },
+    {
+      "id": "pesto_mayo_fillet",
+      "name": "PESTO MAYO FILLET",
+      "description": "",
+      "price_kd": 1.7,
+      "image_url": "",
+      "tags": [
+        "pesto",
+        "mayo",
+        "fillet"
+      ]
+    },
+    {
+      "id": "spicy_chipotle_sauce",
+      "name": "SPICY CHIPOTLE SAUCE",
+      "description": "",
+      "price_kd": 0.2,
+      "image_url": "",
+      "tags": [
+        "spicy",
+        "chipotle",
+        "sauce"
+      ]
+    },
+    {
+      "id": "pesto_mayo_sauce",
+      "name": "PESTO MAYO SAUCE",
+      "description": "",
+      "price_kd": 0.2,
+      "image_url": "",
+      "tags": [
+        "pesto",
+        "mayo",
+        "sauce"
+      ]
+    }
+  ]
+}

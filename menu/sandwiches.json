@@ -1,0 +1,392 @@
+{
+  "id": "sandwiches",
+  "title": "Sandwiches",
+  "items": [
+    {
+      "id": "spicy_chipotle_royale",
+      "name": "SPICY CHIPOTLE ROYALE",
+      "description": "",
+      "price_kd": 1.65,
+      "image_url": "",
+      "tags": [
+        "spicy",
+        "chipotle",
+        "royale"
+      ]
+    },
+    {
+      "id": "spicy_chipotle_beef",
+      "name": "SPICY CHIPOTLE BEEF",
+      "description": "",
+      "price_kd": 1.65,
+      "image_url": "",
+      "tags": [
+        "spicy",
+        "chipotle",
+        "beef"
+      ]
+    },
+    {
+      "id": "pesto_mayo_royale",
+      "name": "PESTO MAYO ROYALE",
+      "description": "",
+      "price_kd": 1.65,
+      "image_url": "",
+      "tags": [
+        "pesto",
+        "mayo",
+        "royale"
+      ]
+    },
+    {
+      "id": "pesto_mayo_fillet",
+      "name": "PESTO MAYO FILLET",
+      "description": "",
+      "price_kd": 1.7,
+      "image_url": "",
+      "tags": [
+        "pesto",
+        "mayo",
+        "fillet"
+      ]
+    },
+    {
+      "id": "classic_crispy_fillet",
+      "name": "CLASSIC CRISPY FILLET",
+      "description": "",
+      "price_kd": 1.65,
+      "image_url": "",
+      "tags": [
+        "classic",
+        "crispy",
+        "fillet"
+      ]
+    },
+    {
+      "id": "spicy_crispy_fillet",
+      "name": "SPICY CRISPY FILLET",
+      "description": "",
+      "price_kd": 1.75,
+      "image_url": "",
+      "tags": [
+        "spicy",
+        "crispy",
+        "fillet"
+      ]
+    },
+    {
+      "id": "chicken_fries_burger",
+      "name": "CHICKEN FRIES BURGER",
+      "description": "",
+      "price_kd": 0.7,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "fries",
+        "burger"
+      ]
+    },
+    {
+      "id": "beef_fries_burger",
+      "name": "BEEF FRIES BURGER",
+      "description": "",
+      "price_kd": 0.7,
+      "image_url": "",
+      "tags": [
+        "beef",
+        "fries",
+        "burger"
+      ]
+    },
+    {
+      "id": "mushroom_n_swiss_xxl",
+      "name": "MUSHROOM 'N' SWISS XXL",
+      "description": "",
+      "price_kd": 1.8,
+      "image_url": "",
+      "tags": [
+        "mushroom",
+        "'n'",
+        "swiss",
+        "xxl"
+      ]
+    },
+    {
+      "id": "junior_mushroom_n_swiss",
+      "name": "JUNIOR MUSHROOM 'N' SWISS",
+      "description": "",
+      "price_kd": 1.1,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "mushroom",
+        "'n'",
+        "swiss"
+      ]
+    },
+    {
+      "id": "junior_steakhouse",
+      "name": "JUNIOR STEAKHOUSE",
+      "description": "",
+      "price_kd": 1.1,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "steakhouse"
+      ]
+    },
+    {
+      "id": "junior_chicken_steakhouse",
+      "name": "JUNIOR CHICKEN STEAKHOUSE",
+      "description": "",
+      "price_kd": 1.1,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "chicken",
+        "steakhouse"
+      ]
+    },
+    {
+      "id": "junior_big_king",
+      "name": "JUNIOR BIG KING",
+      "description": "",
+      "price_kd": 1.1,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "big",
+        "king"
+      ]
+    },
+    {
+      "id": "junior_chicken_big_king",
+      "name": "JUNIOR CHICKEN BIG KING",
+      "description": "",
+      "price_kd": 1.1,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "chicken",
+        "big",
+        "king"
+      ]
+    },
+    {
+      "id": "deluxe_chicken_burger",
+      "name": "DELUXE CHICKEN BURGER",
+      "description": "",
+      "price_kd": 1.1,
+      "image_url": "",
+      "tags": [
+        "deluxe",
+        "chicken",
+        "burger"
+      ]
+    },
+    {
+      "id": "big_king_beef_xl",
+      "name": "BIG KING BEEF XL",
+      "description": "",
+      "price_kd": 1.8,
+      "image_url": "",
+      "tags": [
+        "big",
+        "king",
+        "beef",
+        "xl"
+      ]
+    },
+    {
+      "id": "big_king_royale",
+      "name": "BIG KING ROYALE",
+      "description": "",
+      "price_kd": 1.8,
+      "image_url": "",
+      "tags": [
+        "big",
+        "king",
+        "royale"
+      ]
+    },
+    {
+      "id": "steakhouse_beef",
+      "name": "STEAKHOUSE BEEF",
+      "description": "",
+      "price_kd": 1.7,
+      "image_url": "",
+      "tags": [
+        "steakhouse",
+        "beef"
+      ]
+    },
+    {
+      "id": "grilled_chicken_steakhouse",
+      "name": "GRILLED CHICKEN STEAKHOUSE",
+      "description": "",
+      "price_kd": 1.8,
+      "image_url": "",
+      "tags": [
+        "grilled",
+        "chicken",
+        "steakhouse"
+      ]
+    },
+    {
+      "id": "spicy_chicken_royale",
+      "name": "SPICY CHICKEN ROYALE",
+      "description": "",
+      "price_kd": 1.45,
+      "image_url": "",
+      "tags": [
+        "spicy",
+        "chicken",
+        "royale"
+      ]
+    },
+    {
+      "id": "triple_whopper",
+      "name": "TRIPLE WHOPPER",
+      "description": "",
+      "price_kd": 2.2,
+      "image_url": "",
+      "tags": [
+        "triple",
+        "whopper"
+      ]
+    },
+    {
+      "id": "double_whopper",
+      "name": "DOUBLE WHOPPER",
+      "description": "",
+      "price_kd": 1.8,
+      "image_url": "",
+      "tags": [
+        "double",
+        "whopper"
+      ]
+    },
+    {
+      "id": "chicken_whopper",
+      "name": "CHICKEN WHOPPER",
+      "description": "",
+      "price_kd": 1.6,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "whopper"
+      ]
+    },
+    {
+      "id": "whopper",
+      "name": "WHOPPER",
+      "description": "",
+      "price_kd": 1.4,
+      "image_url": "",
+      "tags": [
+        "whopper"
+      ]
+    },
+    {
+      "id": "plant_based_whopper",
+      "name": "PLANT-BASED WHOPPER",
+      "description": "",
+      "price_kd": 1.4,
+      "image_url": "",
+      "tags": [
+        "plant-based",
+        "whopper"
+      ]
+    },
+    {
+      "id": "king_chicken_fillet",
+      "name": "KING CHICKEN FILLET",
+      "description": "",
+      "price_kd": 1.6,
+      "image_url": "",
+      "tags": [
+        "king",
+        "chicken",
+        "fillet"
+      ]
+    },
+    {
+      "id": "chicken_royale",
+      "name": "CHICKEN ROYALE",
+      "description": "",
+      "price_kd": 1.4,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "royale"
+      ]
+    },
+    {
+      "id": "plant_based_royale",
+      "name": "PLANT-BASED ROYALE",
+      "description": "",
+      "price_kd": 1.4,
+      "image_url": "",
+      "tags": [
+        "plant-based",
+        "royale"
+      ]
+    },
+    {
+      "id": "double_cheese_burger",
+      "name": "DOUBLE CHEESE BURGER",
+      "description": "",
+      "price_kd": 1.2,
+      "image_url": "",
+      "tags": [
+        "double",
+        "cheese",
+        "burger"
+      ]
+    },
+    {
+      "id": "double_chicken_royale",
+      "name": "DOUBLE CHICKEN ROYALE",
+      "description": "",
+      "price_kd": 1.8,
+      "image_url": "",
+      "tags": [
+        "double",
+        "chicken",
+        "royale"
+      ]
+    },
+    {
+      "id": "chicken_burger",
+      "name": "CHICKEN BURGER",
+      "description": "",
+      "price_kd": 1.05,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "burger"
+      ]
+    },
+    {
+      "id": "whopper_jr",
+      "name": "WHOPPER JR",
+      "description": "",
+      "price_kd": 1.1,
+      "image_url": "",
+      "tags": [
+        "whopper",
+        "jr"
+      ]
+    },
+    {
+      "id": "cheeseburger",
+      "name": "CHEESEBURGER",
+      "description": "",
+      "price_kd": 0.65,
+      "image_url": "",
+      "tags": [
+        "cheeseburger"
+      ]
+    }
+  ]
+}

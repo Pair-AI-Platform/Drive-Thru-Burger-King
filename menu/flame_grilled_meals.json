@@ -1,0 +1,194 @@
+{
+  "id": "flame_grilled_meals",
+  "title": "Flame Grilled Meals",
+  "items": [
+    {
+      "id": "spicy_chipotle_beef_meal",
+      "name": "SPICY CHIPOTLE BEEF MEAL",
+      "description": "",
+      "price_kd": 2.5,
+      "image_url": "",
+      "tags": [
+        "spicy",
+        "chipotle",
+        "beef",
+        "meal"
+      ]
+    },
+    {
+      "id": "beef_fries_burger_meal",
+      "name": "BEEF FRIES BURGER MEAL",
+      "description": "",
+      "price_kd": 1.25,
+      "image_url": "",
+      "tags": [
+        "beef",
+        "fries",
+        "burger",
+        "meal"
+      ]
+    },
+    {
+      "id": "mushroom_n_swiss_xxl_meal",
+      "name": "MUSHROOM 'N' SWISS XXL MEAL",
+      "description": "",
+      "price_kd": 2.65,
+      "image_url": "",
+      "tags": [
+        "mushroom",
+        "'n'",
+        "swiss",
+        "xxl",
+        "meal"
+      ]
+    },
+    {
+      "id": "junior_mushroom_n_swiss_meal",
+      "name": "JUNIOR MUSHROOM 'N' SWISS MEAL",
+      "description": "",
+      "price_kd": 1.95,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "mushroom",
+        "'n'",
+        "swiss",
+        "meal"
+      ]
+    },
+    {
+      "id": "junior_steakhouse_meal",
+      "name": "JUNIOR STEAKHOUSE MEAL",
+      "description": "",
+      "price_kd": 1.95,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "steakhouse",
+        "meal"
+      ]
+    },
+    {
+      "id": "junior_big_king_meal",
+      "name": "JUNIOR BIG KING MEAL",
+      "description": "",
+      "price_kd": 1.95,
+      "image_url": "",
+      "tags": [
+        "junior",
+        "big",
+        "king",
+        "meal"
+      ]
+    },
+    {
+      "id": "plant_based_whopper_meal",
+      "name": "PLANT-BASED WHOPPER MEAL",
+      "description": "",
+      "price_kd": 2.25,
+      "image_url": "",
+      "tags": [
+        "plant-based",
+        "whopper",
+        "meal"
+      ]
+    },
+    {
+      "id": "big_king_beef_xl_meal",
+      "name": "BIG KING BEEF XL MEAL",
+      "description": "",
+      "price_kd": 2.65,
+      "image_url": "",
+      "tags": [
+        "big",
+        "king",
+        "beef",
+        "xl",
+        "meal"
+      ]
+    },
+    {
+      "id": "steakhouse_beef_meal",
+      "name": "STEAKHOUSE BEEF MEAL",
+      "description": "",
+      "price_kd": 2.55,
+      "image_url": "",
+      "tags": [
+        "steakhouse",
+        "beef",
+        "meal"
+      ]
+    },
+    {
+      "id": "triple_whopper_meal",
+      "name": "TRIPLE WHOPPER MEAL",
+      "description": "",
+      "price_kd": 3.05,
+      "image_url": "",
+      "tags": [
+        "triple",
+        "whopper",
+        "meal"
+      ]
+    },
+    {
+      "id": "double_whopper_meal",
+      "name": "DOUBLE WHOPPER MEAL",
+      "description": "",
+      "price_kd": 2.65,
+      "image_url": "",
+      "tags": [
+        "double",
+        "whopper",
+        "meal"
+      ]
+    },
+    {
+      "id": "whopper_meal",
+      "name": "WHOPPER MEAL",
+      "description": "",
+      "price_kd": 2.25,
+      "image_url": "",
+      "tags": [
+        "whopper",
+        "meal"
+      ]
+    },
+    {
+      "id": "whopper_jr_meal",
+      "name": "WHOPPER JR MEAL",
+      "description": "",
+      "price_kd": 1.95,
+      "image_url": "",
+      "tags": [
+        "whopper",
+        "jr",
+        "meal"
+      ]
+    },
+    {
+      "id": "double_cheese_burger_meal",
+      "name": "DOUBLE CHEESE BURGER MEAL",
+      "description": "",
+      "price_kd": 2.05,
+      "image_url": "",
+      "tags": [
+        "double",
+        "cheese",
+        "burger",
+        "meal"
+      ]
+    },
+    {
+      "id": "cheeseburger_meal",
+      "name": "CHEESEBURGER MEAL",
+      "description": "",
+      "price_kd": 1.5,
+      "image_url": "",
+      "tags": [
+        "cheeseburger",
+        "meal"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "15_kd_deals_up_to_50_off",
+  "title": "1.5 KD Deals (up to 50% off",
+  "items": [
+    {
+      "id": "double_the_burgers",
+      "name": "DOUBLE THE BURGERS",
+      "description": "",
+      "price_kd": 1.5,
+      "image_url": "",
+      "tags": [
+        "double",
+        "the",
+        "burgers"
+      ]
+    },
+    {
+      "id": "double_the_kids",
+      "name": "DOUBLE THE KIDS",
+      "description": "",
+      "price_kd": 1.5,
+      "image_url": "",
+      "tags": [
+        "double",
+        "the",
+        "kids"
+      ]
+    },
+    {
+      "id": "mojito_deal",
+      "name": "MOJITO DEAL",
+      "description": "",
+      "price_kd": 1.5,
+      "image_url": "",
+      "tags": [
+        "mojito",
+        "deal"
+      ]
+    },
+    {
+      "id": "snack_deal",
+      "name": "SNACK DEAL",
+      "description": "",
+      "price_kd": 1.5,
+      "image_url": "",
+      "tags": [
+        "snack",
+        "deal"
+      ]
+    },
+    {
+      "id": "500_fills_deal",
+      "name": "500 FILLS DEAL",
+      "description": "",
+      "price_kd": 1.5,
+      "image_url": "",
+      "tags": [
+        "500",
+        "fills",
+        "deal"
+      ]
+    }
+  ]
+}

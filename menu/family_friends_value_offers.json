@@ -1,0 +1,168 @@
+{
+  "id": "family_friends_value_offers",
+  "title": "FAMILY & FRIENDS VALUE OFFERS",
+  "items": [
+    {
+      "id": "2_royale_kids_meal",
+      "name": "2 Royale + Kids meal",
+      "description": "",
+      "price_kd": 3.5,
+      "image_url": "",
+      "tags": [
+        "2",
+        "royale",
+        "+",
+        "kids",
+        "meal"
+      ]
+    },
+    {
+      "id": "2_whopper_kids_meal",
+      "name": "2 Whopper + Kids meal",
+      "description": "",
+      "price_kd": 3.5,
+      "image_url": "",
+      "tags": [
+        "2",
+        "whopper",
+        "+",
+        "kids",
+        "meal"
+      ]
+    },
+    {
+      "id": "1_royale_1_whopper_kids_meal",
+      "name": "1 Royale + 1 Whopper + Kids meal",
+      "description": "",
+      "price_kd": 3.5,
+      "image_url": "",
+      "tags": [
+        "1",
+        "royale",
+        "+",
+        "1",
+        "whopper",
+        "+",
+        "kids",
+        "meal"
+      ]
+    },
+    {
+      "id": "1_meal_2kids_meals",
+      "name": "1 MEAL+ 2KIDS MEALS",
+      "description": "",
+      "price_kd": 3.25,
+      "image_url": "",
+      "tags": [
+        "1",
+        "meal+",
+        "2kids",
+        "meals"
+      ]
+    },
+    {
+      "id": "super_mix_meal",
+      "name": "Super Mix Meal",
+      "description": "",
+      "price_kd": 4.25,
+      "image_url": "",
+      "tags": [
+        "super",
+        "mix",
+        "meal"
+      ]
+    },
+    {
+      "id": "mix_royale_family_deal",
+      "name": "Mix Royale Family Deal",
+      "description": "",
+      "price_kd": 5.25,
+      "image_url": "",
+      "tags": [
+        "mix",
+        "royale",
+        "family",
+        "deal"
+      ]
+    },
+    {
+      "id": "chicken_royale_family_deal",
+      "name": "Chicken Royale Family Deal",
+      "description": "",
+      "price_kd": 5.25,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "royale",
+        "family",
+        "deal"
+      ]
+    },
+    {
+      "id": "whopper_family_deal",
+      "name": "Whopper Family Deal",
+      "description": "",
+      "price_kd": 5.25,
+      "image_url": "",
+      "tags": [
+        "whopper",
+        "family",
+        "deal"
+      ]
+    },
+    {
+      "id": "mix_match6_sandwiches",
+      "name": "Mix & Match(6 Sandwiches)",
+      "description": "",
+      "price_kd": 7.25,
+      "image_url": "",
+      "tags": [
+        "mix",
+        "&",
+        "match(6",
+        "sandwiches"
+      ]
+    },
+    {
+      "id": "mega_mix_royale_family_deal",
+      "name": "Mega Mix Royale Family Deal",
+      "description": "",
+      "price_kd": 8.25,
+      "image_url": "",
+      "tags": [
+        "mega",
+        "mix",
+        "royale",
+        "family",
+        "deal"
+      ]
+    },
+    {
+      "id": "mega_royale_family_deal",
+      "name": "Mega Royale Family Deal",
+      "description": "",
+      "price_kd": 8.25,
+      "image_url": "",
+      "tags": [
+        "mega",
+        "royale",
+        "family",
+        "deal"
+      ]
+    },
+    {
+      "id": "mega_whopper_royale_family_deal",
+      "name": "Mega Whopper Royale Family Deal",
+      "description": "",
+      "price_kd": 8.25,
+      "image_url": "",
+      "tags": [
+        "mega",
+        "whopper",
+        "royale",
+        "family",
+        "deal"
+      ]
+    }
+  ]
+}

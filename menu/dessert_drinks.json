@@ -1,0 +1,194 @@
+{
+  "id": "dessert_drinks",
+  "title": "Dessert & Drinks",
+  "items": [
+    {
+      "id": "hershey_pie",
+      "name": "HERSHEY PIE",
+      "description": "",
+      "price_kd": 0.75,
+      "image_url": "",
+      "tags": [
+        "hershey",
+        "pie"
+      ]
+    },
+    {
+      "id": "oreo_cake",
+      "name": "OREO CAKE",
+      "description": "",
+      "price_kd": 0.75,
+      "image_url": "",
+      "tags": [
+        "oreo",
+        "cake"
+      ]
+    },
+    {
+      "id": "apple_pie",
+      "name": "APPLE PIE",
+      "description": "",
+      "price_kd": 0.45,
+      "image_url": "",
+      "tags": [
+        "apple",
+        "pie"
+      ]
+    },
+    {
+      "id": "blue_lagoon_mojito",
+      "name": "BLUE LAGOON MOJITO",
+      "description": "",
+      "price_kd": 0.75,
+      "image_url": "",
+      "tags": [
+        "blue",
+        "lagoon",
+        "mojito"
+      ]
+    },
+    {
+      "id": "king_on_the_beach_mojito",
+      "name": "KING ON THE BEACH MOJITO",
+      "description": "",
+      "price_kd": 0.75,
+      "image_url": "",
+      "tags": [
+        "king",
+        "on",
+        "the",
+        "beach",
+        "mojito"
+      ]
+    },
+    {
+      "id": "classic_mojito",
+      "name": "CLASSIC MOJITO",
+      "description": "",
+      "price_kd": 0.75,
+      "image_url": "",
+      "tags": [
+        "classic",
+        "mojito"
+      ]
+    },
+    {
+      "id": "orange_juice",
+      "name": "ORANGE JUICE",
+      "description": "",
+      "price_kd": 0.6,
+      "image_url": "",
+      "tags": [
+        "orange",
+        "juice"
+      ]
+    },
+    {
+      "id": "coca_cola",
+      "name": "COCA-COLA",
+      "description": "",
+      "price_kd": 0.45,
+      "image_url": "",
+      "tags": [
+        "coca-cola"
+      ]
+    },
+    {
+      "id": "coke_zero",
+      "name": "COKE ZERO",
+      "description": "",
+      "price_kd": 0.45,
+      "image_url": "",
+      "tags": [
+        "coke",
+        "zero"
+      ]
+    },
+    {
+      "id": "fanta",
+      "name": "FANTA®",
+      "description": "",
+      "price_kd": 0.45,
+      "image_url": "",
+      "tags": [
+        "fanta®"
+      ]
+    },
+    {
+      "id": "sprite",
+      "name": "SPRITE®",
+      "description": "",
+      "price_kd": 0.45,
+      "image_url": "",
+      "tags": [
+        "sprite®"
+      ]
+    },
+    {
+      "id": "american_coffee",
+      "name": "AMERICAN COFFEE",
+      "description": "",
+      "price_kd": 0.75,
+      "image_url": "",
+      "tags": [
+        "american",
+        "coffee"
+      ]
+    },
+    {
+      "id": "cappuccino",
+      "name": "CAPPUCCINO",
+      "description": "",
+      "price_kd": 0.85,
+      "image_url": "",
+      "tags": [
+        "cappuccino"
+      ]
+    },
+    {
+      "id": "latte",
+      "name": "LATTE",
+      "description": "",
+      "price_kd": 0.85,
+      "image_url": "",
+      "tags": [
+        "latte"
+      ]
+    },
+    {
+      "id": "chocolate_shake",
+      "name": "CHOCOLATE SHAKE",
+      "description": "",
+      "price_kd": 0.75,
+      "image_url": "",
+      "tags": [
+        "chocolate",
+        "shake"
+      ]
+    },
+    {
+      "id": "vanilla_shake",
+      "name": "VANILLA SHAKE",
+      "description": "",
+      "price_kd": 0.75,
+      "image_url": "",
+      "tags": [
+        "vanilla",
+        "shake"
+      ]
+    },
+    {
+      "id": "mineral_water_500_ml",
+      "name": "MINERAL WATER 500 ML",
+      "description": "",
+      "price_kd": 0.25,
+      "image_url": "",
+      "tags": [
+        "mineral",
+        "water",
+        "500",
+        "ml"
+      ]
+    }
+  ]
+}

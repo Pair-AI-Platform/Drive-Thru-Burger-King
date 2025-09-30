@@ -1,0 +1,185 @@
+{
+  "id": "breakfast_meals_6_am_to_11_am",
+  "title": "BREAKFAST MEALS (6 AM to 11 AM)",
+  "items": [
+    {
+      "id": "king_croissanwich",
+      "name": "KING CROISSAN'WICH",
+      "description": "",
+      "price_kd": 0.9,
+      "image_url": "",
+      "tags": [
+        "king",
+        "croissan'wich"
+      ]
+    },
+    {
+      "id": "turkey_egg_croissanwich",
+      "name": "TURKEY EGG CROISSAN'WICH",
+      "description": "",
+      "price_kd": 0.9,
+      "image_url": "",
+      "tags": [
+        "turkey",
+        "egg",
+        "croissan'wich"
+      ]
+    },
+    {
+      "id": "egg_sausage_croissanwich",
+      "name": "EGG SAUSAGE CROISSAN'WICH",
+      "description": "",
+      "price_kd": 0.7,
+      "image_url": "",
+      "tags": [
+        "egg",
+        "sausage",
+        "croissan'wich"
+      ]
+    },
+    {
+      "id": "enormous_omelette",
+      "name": "ENORMOUS OMELETTE",
+      "description": "",
+      "price_kd": 1.5,
+      "image_url": "",
+      "tags": [
+        "enormous",
+        "omelette"
+      ]
+    },
+    {
+      "id": "sausage_croissanwich",
+      "name": "SAUSAGE CROISSAN'WICH",
+      "description": "",
+      "price_kd": 0.7,
+      "image_url": "",
+      "tags": [
+        "sausage",
+        "croissan'wich"
+      ]
+    },
+    {
+      "id": "egg_bacon_croissanwich",
+      "name": "EGG BACON CROISSAN'WICH",
+      "description": "",
+      "price_kd": 0.7,
+      "image_url": "",
+      "tags": [
+        "egg",
+        "bacon",
+        "croissan'wich"
+      ]
+    },
+    {
+      "id": "chicken_croissanwich",
+      "name": "CHICKEN CROISSAN'WICH",
+      "description": "",
+      "price_kd": 0.9,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "croissan'wich"
+      ]
+    },
+    {
+      "id": "2kd_breakfast_menu",
+      "name": "2KD BREAKFAST MENU",
+      "description": "",
+      "price_kd": 2.0,
+      "image_url": "",
+      "tags": [
+        "2kd",
+        "breakfast",
+        "menu"
+      ]
+    },
+    {
+      "id": "king_croissanwich_meal",
+      "name": "KING CROISSAN'WICH MEAL",
+      "description": "",
+      "price_kd": 1.75,
+      "image_url": "",
+      "tags": [
+        "king",
+        "croissan'wich",
+        "meal"
+      ]
+    },
+    {
+      "id": "turkey_egg_croissanwich_meal",
+      "name": "TURKEY EGG CROISSAN'WICH MEAL",
+      "description": "",
+      "price_kd": 1.75,
+      "image_url": "",
+      "tags": [
+        "turkey",
+        "egg",
+        "croissan'wich",
+        "meal"
+      ]
+    },
+    {
+      "id": "egg_sausage_croissanwich_meal",
+      "name": "EGG SAUSAGE CROISSAN'WICH MEAL",
+      "description": "",
+      "price_kd": 1.75,
+      "image_url": "",
+      "tags": [
+        "egg",
+        "sausage",
+        "croissan'wich",
+        "meal"
+      ]
+    },
+    {
+      "id": "enormous_omelette_meal",
+      "name": "ENORMOUS OMELETTE MEAL",
+      "description": "",
+      "price_kd": 2.35,
+      "image_url": "",
+      "tags": [
+        "enormous",
+        "omelette",
+        "meal"
+      ]
+    },
+    {
+      "id": "sausage_croissanwich_meal",
+      "name": "SAUSAGE CROISSAN'WICH MEAL",
+      "description": "",
+      "price_kd": 1.55,
+      "image_url": "",
+      "tags": [
+        "sausage",
+        "croissan'wich",
+        "meal"
+      ]
+    },
+    {
+      "id": "egg_bacon_croissanwich_meal",
+      "name": "EGG BACON CROISSAN'WICH MEAL",
+      "description": "",
+      "price_kd": 1.55,
+      "image_url": "",
+      "tags": [
+        "egg",
+        "bacon",
+        "croissan'wich",
+        "meal"
+      ]
+    },
+    {
+      "id": "chicken_croissanwich_meal",
+      "name": "CHICKEN CROISSAN'WICH MEAL",
+      "description": "",
+      "price_kd": 1.75,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "croissan'wich",
+        "meal"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "1_kd_mid_month_meals",
+  "title": "1 KD MID-MONTH MEALS",
+  "items": [
+    {
+      "id": "1_kd_mid_month_meal_whopper",
+      "name": "1 KD MID-MONTH MEAL – WHOPPER",
+      "description": "",
+      "price_kd": 1.0,
+      "image_url": "",
+      "tags": [
+        "1",
+        "kd",
+        "mid-month",
+        "meal",
+        "–",
+        "whopper"
+      ]
+    },
+    {
+      "id": "1_kd_mid_month_meal_classic_crispy_fillet",
+      "name": "1 KD MID-MONTH MEAL – CLASSIC CRISPY FILLET",
+      "description": "",
+      "price_kd": 1.0,
+      "image_url": "",
+      "tags": [
+        "1",
+        "kd",
+        "mid-month",
+        "meal",
+        "–",
+        "classic",
+        "crispy",
+        "fillet"
+      ]
+    },
+    {
+      "id": "1_kd_mid_month_meal_chicken_burger",
+      "name": "1 KD MID-MONTH MEAL – CHICKEN BURGER",
+      "description": "",
+      "price_kd": 1.0,
+      "image_url": "",
+      "tags": [
+        "1",
+        "kd",
+        "mid-month",
+        "meal",
+        "–",
+        "chicken",
+        "burger"
+      ]
+    },
+    {
+      "id": "1_kd_mid_month_meal_6_pcs_chicken_tender",
+      "name": "1 KD MID-MONTH MEAL – 6 PCS CHICKEN TENDER",
+      "description": "",
+      "price_kd": 1.0,
+      "image_url": "",
+      "tags": [
+        "1",
+        "kd",
+        "mid-month",
+        "meal",
+        "–",
+        "6",
+        "pcs",
+        "chicken",
+        "tender"
+      ]
+    },
+    {
+      "id": "1_kd_mid_month_meal_junior_steakhouse",
+      "name": "1 KD MID-MONTH MEAL – JUNIOR STEAKHOUSE",
+      "description": "",
+      "price_kd": 1.0,
+      "image_url": "",
+      "tags": [
+        "1",
+        "kd",
+        "mid-month",
+        "meal",
+        "–",
+        "junior",
+        "steakhouse"
+      ]
+    },
+    {
+      "id": "1_kd_mid_month_meal_plant_based_royale",
+      "name": "1 KD MID-MONTH MEAL – PLANT BASED ROYALE",
+      "description": "",
+      "price_kd": 1.0,
+      "image_url": "",
+      "tags": [
+        "1",
+        "kd",
+        "mid-month",
+        "meal",
+        "–",
+        "plant",
+        "based",
+        "royale"
+      ]
+    }
+  ]
+}

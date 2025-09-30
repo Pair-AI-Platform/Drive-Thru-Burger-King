@@ -1,0 +1,94 @@
+{
+  "id": "kings_plant_based",
+  "title": "KING'S PLANT-BASED",
+  "items": [
+    {
+      "id": "plant_based_royale_meal",
+      "name": "PLANT-BASED ROYALE MEAL",
+      "description": "",
+      "price_kd": 2.25,
+      "image_url": "",
+      "tags": [
+        "plant-based",
+        "royale",
+        "meal"
+      ]
+    },
+    {
+      "id": "plant_based_whopper_meal",
+      "name": "PLANT-BASED WHOPPER MEAL",
+      "description": "",
+      "price_kd": 2.25,
+      "image_url": "",
+      "tags": [
+        "plant-based",
+        "whopper",
+        "meal"
+      ]
+    },
+    {
+      "id": "6_pcs_plant_based_nuggets_meal",
+      "name": "6 PCS PLANT-BASED NUGGETS MEAL",
+      "description": "",
+      "price_kd": 1.9,
+      "image_url": "",
+      "tags": [
+        "6",
+        "pcs",
+        "plant-based",
+        "nuggets",
+        "meal"
+      ]
+    },
+    {
+      "id": "4_pcs_plant_based_nuggets_kids_meal",
+      "name": "4 PCS PLANT-BASED NUGGETS KIDS MEAL",
+      "description": "",
+      "price_kd": 1.0,
+      "image_url": "",
+      "tags": [
+        "4",
+        "pcs",
+        "plant-based",
+        "nuggets",
+        "kids",
+        "meal"
+      ]
+    },
+    {
+      "id": "6_pcs_plant_based_nuggets",
+      "name": "6 PCS PLANT-BASED NUGGETS",
+      "description": "",
+      "price_kd": 1.0,
+      "image_url": "",
+      "tags": [
+        "6",
+        "pcs",
+        "plant-based",
+        "nuggets"
+      ]
+    },
+    {
+      "id": "plant_based_royale",
+      "name": "PLANT-BASED ROYALE",
+      "description": "",
+      "price_kd": 1.4,
+      "image_url": "",
+      "tags": [
+        "plant-based",
+        "royale"
+      ]
+    },
+    {
+      "id": "plant_based_whopper",
+      "name": "PLANT-BASED WHOPPER",
+      "description": "",
+      "price_kd": 1.4,
+      "image_url": "",
+      "tags": [
+        "plant-based",
+        "whopper"
+      ]
+    }
+  ]
+}

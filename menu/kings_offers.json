@@ -1,0 +1,141 @@
+{
+  "id": "kings_offers",
+  "title": "King’s Offers",
+  "items": [
+    {
+      "id": "hershey_2_for_2_kd",
+      "name": "HERSHEY 2 FOR 2 KD",
+      "description": "",
+      "price_kd": 2.0,
+      "image_url": "",
+      "tags": [
+        "hershey",
+        "2",
+        "for",
+        "2",
+        "kd"
+      ]
+    },
+    {
+      "id": "royale_2_for_2_kd",
+      "name": "ROYALE 2 FOR 2 KD",
+      "description": "",
+      "price_kd": 2.0,
+      "image_url": "",
+      "tags": [
+        "royale",
+        "2",
+        "for",
+        "2",
+        "kd"
+      ]
+    },
+    {
+      "id": "whopper_2_for_2_kd",
+      "name": "WHOPPER 2 FOR 2 KD",
+      "description": "",
+      "price_kd": 2.0,
+      "image_url": "",
+      "tags": [
+        "whopper",
+        "2",
+        "for",
+        "2",
+        "kd"
+      ]
+    },
+    {
+      "id": "spicy_royale_2_for_2_kd",
+      "name": "SPICY ROYALE 2 FOR 2 KD",
+      "description": "",
+      "price_kd": 2.0,
+      "image_url": "",
+      "tags": [
+        "spicy",
+        "royale",
+        "2",
+        "for",
+        "2",
+        "kd"
+      ]
+    },
+    {
+      "id": "king_deal_meal",
+      "name": "KING DEAL MEAL",
+      "description": "",
+      "price_kd": 2.5,
+      "image_url": "",
+      "tags": [
+        "king",
+        "deal",
+        "meal"
+      ]
+    },
+    {
+      "id": "fillet_deal",
+      "name": "FILLET DEAL",
+      "description": "",
+      "price_kd": 2.75,
+      "image_url": "",
+      "tags": [
+        "fillet",
+        "deal"
+      ]
+    },
+    {
+      "id": "jr_king_deal_meal",
+      "name": "JR KING DEAL MEAL",
+      "description": "",
+      "price_kd": 1.85,
+      "image_url": "",
+      "tags": [
+        "jr",
+        "king",
+        "deal",
+        "meal"
+      ]
+    },
+    {
+      "id": "double_king_deal_meal",
+      "name": "DOUBLE KING DEAL MEAL",
+      "description": "",
+      "price_kd": 3.25,
+      "image_url": "",
+      "tags": [
+        "double",
+        "king",
+        "deal",
+        "meal"
+      ]
+    },
+    {
+      "id": "double_spicy_royale_deal",
+      "name": "DOUBLE SPICY ROYALE DEAL",
+      "description": "",
+      "price_kd": 2.65,
+      "image_url": "",
+      "tags": [
+        "double",
+        "spicy",
+        "royale",
+        "deal"
+      ]
+    },
+    {
+      "id": "buy_1_get_1_free_beef_steakhouse",
+      "name": "BUY 1 GET 1 FREE BEEF STEAKHOUSE",
+      "description": "",
+      "price_kd": 2.85,
+      "image_url": "",
+      "tags": [
+        "buy",
+        "1",
+        "get",
+        "1",
+        "free",
+        "beef",
+        "steakhouse"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "id": "sides_salads",
+  "title": "Sides & Salads",
+  "items": [
+    {
+      "id": "spicy_sprinkles",
+      "name": "SPICY SPRINKLES",
+      "description": "",
+      "price_kd": 0.1,
+      "image_url": "",
+      "tags": [
+        "spicy",
+        "sprinkles"
+      ]
+    },
+    {
+      "id": "chicken_wings_bucket",
+      "name": "CHICKEN WINGS BUCKET",
+      "description": "",
+      "price_kd": 3.95,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "wings",
+        "bucket"
+      ]
+    },
+    {
+      "id": "chicken_wings",
+      "name": "CHICKEN WINGS",
+      "description": "",
+      "price_kd": 1.0,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "wings"
+      ]
+    },
+    {
+      "id": "fries_ketchup_mayonnaise",
+      "name": "FRIES KETCHUP MAYONNAISE",
+      "description": "",
+      "price_kd": 0.85,
+      "image_url": "",
+      "tags": [
+        "fries",
+        "ketchup",
+        "mayonnaise"
+      ]
+    },
+    {
+      "id": "chicken_fries",
+      "name": "CHICKEN FRIES",
+      "description": "",
+      "price_kd": 1.0,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "fries"
+      ]
+    },
+    {
+      "id": "6_pcs_plant_based_nuggets",
+      "name": "6 PCS PLANT-BASED NUGGETS",
+      "description": "",
+      "price_kd": 1.0,
+      "image_url": "",
+      "tags": [
+        "6",
+        "pcs",
+        "plant-based",
+        "nuggets"
+      ]
+    },
+    {
+      "id": "jalapeno_cheese_nuggets",
+      "name": "JALAPENO CHEESE NUGGETS",
+      "description": "",
+      "price_kd": 0.9,
+      "image_url": "",
+      "tags": [
+        "jalapeno",
+        "cheese",
+        "nuggets"
+      ]
+    },
+    {
+      "id": "4_pcs_mozzarella_sticks",
+      "name": "4 PCS MOZZARELLA STICKS",
+      "description": "",
+      "price_kd": 1.0,
+      "image_url": "",
+      "tags": [
+        "4",
+        "pcs",
+        "mozzarella",
+        "sticks"
+      ]
+    },
+    {
+      "id": "curly_fries",
+      "name": "CURLY FRIES",
+      "description": "",
+      "price_kd": 0.75,
+      "image_url": "",
+      "tags": [
+        "curly",
+        "fries"
+      ]
+    },
+    {
+      "id": "fries",
+      "name": "FRIES",
+      "description": "",
+      "price_kd": 0.65,
+      "image_url": "",
+      "tags": [
+        "fries"
+      ]
+    },
+    {
+      "id": "spicy_fries",
+      "name": "SPICY FRIES",
+      "description": "",
+      "price_kd": 0.75,
+      "image_url": "",
+      "tags": [
+        "spicy",
+        "fries"
+      ]
+    },
+    {
+      "id": "family_fries",
+      "name": "FAMILY FRIES",
+      "description": "",
+      "price_kd": 1.4,
+      "image_url": "",
+      "tags": [
+        "family",
+        "fries"
+      ]
+    },
+    {
+      "id": "mix_fries",
+      "name": "Mix Fries",
+      "description": "",
+      "price_kd": 1.5,
+      "image_url": "",
+      "tags": [
+        "mix",
+        "fries"
+      ]
+    },
+    {
+      "id": "onion_rings",
+      "name": "ONION RINGS",
+      "description": "",
+      "price_kd": 0.75,
+      "image_url": "",
+      "tags": [
+        "onion",
+        "rings"
+      ]
+    },
+    {
+      "id": "chicken_strips_2_pcs",
+      "name": "CHICKEN STRIPS 2 PCS",
+      "description": "",
+      "price_kd": 0.85,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "strips",
+        "2",
+        "pcs"
+      ]
+    },
+    {
+      "id": "chicken_strips_3_pcs",
+      "name": "CHICKEN STRIPS 3 PCS",
+      "description": "",
+      "price_kd": 1.15,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "strips",
+        "3",
+        "pcs"
+      ]
+    },
+    {
+      "id": "chicken_tenders",
+      "name": "CHICKEN TENDERS",
+      "description": "",
+      "price_kd": 0.8,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "tenders"
+      ]
+    },
+    {
+      "id": "snack_box_plus",
+      "name": "SNACK BOX PLUS",
+      "description": "",
+      "price_kd": 1.75,
+      "image_url": "",
+      "tags": [
+        "snack",
+        "box",
+        "plus"
+      ]
+    },
+    {
+      "id": "coleslaw",
+      "name": "COLESLAW",
+      "description": "",
+      "price_kd": 0.5,
+      "image_url": "",
+      "tags": [
+        "coleslaw"
+      ]
+    },
+    {
+      "id": "king_salad",
+      "name": "KING SALAD",
+      "description": "",
+      "price_kd": 1.25,
+      "image_url": "",
+      "tags": [
+        "king",
+        "salad"
+      ]
+    },
+    {
+      "id": "king_chicken_salad",
+      "name": "KING CHICKEN SALAD",
+      "description": "",
+      "price_kd": 1.75,
+      "image_url": "",
+      "tags": [
+        "king",
+        "chicken",
+        "salad"
+      ]
+    },
+    {
+      "id": "spicy_chipotle_sauce",
+      "name": "SPICY CHIPOTLE SAUCE",
+      "description": "",
+      "price_kd": 0.2,
+      "image_url": "",
+      "tags": [
+        "spicy",
+        "chipotle",
+        "sauce"
+      ]
+    },
+    {
+      "id": "pesto_mayo_sauce",
+      "name": "PESTO MAYO SAUCE",
+      "description": "",
+      "price_kd": 0.2,
+      "image_url": "",
+      "tags": [
+        "pesto",
+        "mayo",
+        "sauce"
+      ]
+    },
+    {
+      "id": "bbq_sauce",
+      "name": "BBQ SAUCE",
+      "description": "",
+      "price_kd": 0.1,
+      "image_url": "",
+      "tags": [
+        "bbq",
+        "sauce"
+      ]
+    },
+    {
+      "id": "mayochup_sauce",
+      "name": "MAYO’CHUP SAUCE",
+      "description": "",
+      "price_kd": 0.25,
+      "image_url": "",
+      "tags": [
+        "mayo’chup",
+        "sauce"
+      ]
+    },
+    {
+      "id": "garlic_mayo",
+      "name": "GARLIC MAYO",
+      "description": "",
+      "price_kd": 0.1,
+      "image_url": "",
+      "tags": [
+        "garlic",
+        "mayo"
+      ]
+    },
+    {
+      "id": "2_mayonnaise_packet",
+      "name": "2 MAYONNAISE PACKET",
+      "description": "",
+      "price_kd": 0.05,
+      "image_url": "",
+      "tags": [
+        "2",
+        "mayonnaise",
+        "packet"
+      ]
+    },
+    {
+      "id": "marinara_sauce",
+      "name": "MARINARA SAUCE",
+      "description": "",
+      "price_kd": 0.15,
+      "image_url": "",
+      "tags": [
+        "marinara",
+        "sauce"
+      ]
+    },
+    {
+      "id": "fiery_sauce",
+      "name": "FIERY SAUCE",
+      "description": "",
+      "price_kd": 0.1,
+      "image_url": "",
+      "tags": [
+        "fiery",
+        "sauce"
+      ]
+    }
+  ]
+}

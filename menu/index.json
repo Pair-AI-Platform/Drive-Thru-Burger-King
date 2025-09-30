@@ -1,0 +1,149 @@
+{
+  "categories": [
+    {
+      "id": "1_kd_mid_month_meals",
+      "title": "1 KD MID-MONTH MEALS",
+      "file": "1_kd_mid_month_meals.json"
+    },
+    {
+      "id": "15_kd_deals_up_to_50_off",
+      "title": "1.5 KD Deals (up to 50% off",
+      "file": "15_kd_deals_up_to_50_off.json"
+    },
+    {
+      "id": "breakfast_meals_6_am_to_11_am",
+      "title": "BREAKFAST MEALS (6 AM to 11 AM)",
+      "file": "breakfast_meals_6_am_to_11_am.json"
+    },
+    {
+      "id": "chicken_crispy_meals",
+      "title": "CHICKEN & CRISPY MEALS",
+      "file": "chicken_crispy_meals.json"
+    },
+    {
+      "id": "dessert_drinks",
+      "title": "Dessert & Drinks",
+      "file": "dessert_drinks.json"
+    },
+    {
+      "id": "family_friends_value_offers",
+      "title": "FAMILY & FRIENDS VALUE OFFERS",
+      "file": "family_friends_value_offers.json"
+    },
+    {
+      "id": "flame_grilled_meals",
+      "title": "Flame Grilled Meals",
+      "file": "flame_grilled_meals.json"
+    },
+    {
+      "id": "junior_deluxe_menu",
+      "title": "Junior Deluxe Menu",
+      "file": "junior_deluxe_menu.json"
+    },
+    {
+      "id": "king_wings",
+      "title": "KING WINGS",
+      "file": "king_wings.json"
+    },
+    {
+      "id": "kings_plant_based",
+      "title": "KING'S PLANT-BASED",
+      "file": "kings_plant_based.json"
+    },
+    {
+      "id": "kids_meals",
+      "title": "Kids Meals",
+      "file": "kids_meals.json"
+    },
+    {
+      "id": "kings_offers",
+      "title": "King’s Offers",
+      "file": "kings_offers.json"
+    },
+    {
+      "id": "new_full_sauce",
+      "title": "NEW FULL SAUCE",
+      "file": "new_full_sauce.json"
+    },
+    {
+      "id": "super_king_meals",
+      "title": "SUPER KING MEALS",
+      "file": "super_king_meals.json"
+    },
+    {
+      "id": "sandwiches",
+      "title": "Sandwiches",
+      "file": "sandwiches.json"
+    },
+    {
+      "id": "sides_salads",
+      "title": "Sides & Salads",
+      "file": "sides_salads.json"
+    },
+    {
+      "id": "up_to_50_off",
+      "title": "UP TO 50% OFF",
+      "file": "up_to_50_off.json"
+    }
+  ],
+  "synonyms": {
+    "كولا": "Coca Cola",
+    "بيبسي": "Coca Cola",
+    "حار": "Spicy",
+    "سبايسي": "Spicy",
+    "وجبة": "Meal",
+    "سندويتش": "Sandwich",
+    "ساندويتش": "Sandwich",
+    "ساندوتش": "Sandwich",
+    "ميلك شيك فراولة": "Strawberry Milkshake",
+    "بطاط": "Fries",
+    "بطاطا": "Fries",
+    "دجاج": "Chicken",
+    "تشيكن": "Chicken",
+    "شيكن": "Chicken",
+    "برجر": "Burger",
+    "برغر": "Burger",
+    "لحم": "Beef",
+    "بيف": "Beef",
+    "جبنة": "Cheese",
+    "تشيز": "Cheese",
+    "ملك": "King",
+    "كينج": "King",
+    "كنج": "King",
+    "رويال": "Royale",
+    "رويالي": "Royale",
+    "مقرمش": "Crispy",
+    "كريسبي": "Crispy",
+    "مشوي": "Grilled",
+    "جريلد": "Grilled",
+    "صغير": "Junior",
+    "جونيور": "Junior",
+    "كبير": "Double",
+    "دبل": "Double",
+    "مزدوج": "Double",
+    "واتس اب": "Whopper",
+    "وابر": "Whopper",
+    "هوبر": "Whopper",
+    "فيليه": "Fillet",
+    "فيليت": "Fillet",
+    "عرض": "Offer",
+    "عروض": "Offers",
+    "أوفر": "Offer",
+    "أوفرز": "Offers",
+    "حلويات": "Dessert",
+    "ديسيرت": "Dessert",
+    "مشروبات": "Drinks",
+    "درينكس": "Drinks",
+    "سلطة": "Salad",
+    "سلطات": "Salads",
+    "سايد": "Side",
+    "جانبي": "Side",
+    "وجبات": "Meals",
+    "ميلز": "Meals",
+    "عائلي": "Family",
+    "فاميلي": "Family",
+    "أطفال": "Kids",
+    "كيدز": "Kids",
+    "عادي": "regular"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "king_wings",
+  "title": "KING WINGS",
+  "items": [
+    {
+      "id": "chicken_wings_bucket",
+      "name": "CHICKEN WINGS BUCKET",
+      "description": "",
+      "price_kd": 3.95,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "wings",
+        "bucket"
+      ]
+    },
+    {
+      "id": "chicken_wings",
+      "name": "CHICKEN WINGS",
+      "description": "",
+      "price_kd": 1.0,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "wings"
+      ]
+    },
+    {
+      "id": "chicken_wings_meal",
+      "name": "CHICKEN WINGS MEAL",
+      "description": "",
+      "price_kd": 2.25,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "wings",
+        "meal"
+      ]
+    },
+    {
+      "id": "chicken_wings_meal_plus",
+      "name": "CHICKEN WINGS MEAL PLUS ",
+      "description": "",
+      "price_kd": 2.4,
+      "image_url": "",
+      "tags": [
+        "chicken",
+        "wings",
+        "meal",
+        "plus"
+      ]
+    }
+  ]
+}
